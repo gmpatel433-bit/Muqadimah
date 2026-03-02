@@ -1,0 +1,22 @@
+{
+  "name": "Hadith Sciences Quiz Academy",
+  "short_name": "Hadith Sciences",
+  "description": "Study, quiz and flashcards for Muqaddimah Usool Al-Hadith",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0c14",
+  "theme_color": "#0a0c14",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/0a0c14/3ecfa0?text=H",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/0a0c14/3ecfa0?text=H",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
